@@ -1,0 +1,802 @@
+{
+  "reviewer": "AI cross-review and primary-agent adjudication",
+  "method": "Initial independent agent review plus primary-agent semantic adjudication of seven replacement anchors; no classifier called",
+  "annotation_file_sha256": "7b11d9c54939cb6f5753205a2a8fda09d40a1dcf10d53fd99021f06052b72a3d",
+  "total_reviewed": 88,
+  "accept_count": 88,
+  "change_count": 0,
+  "reviews": [
+    {
+      "source_line": 81703,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问配送站点位置，是配送信息查询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 82407,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问货物预计到达时间，目标是物流到达。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 82427,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确请客服代为重新申请退货退款，是实际提交售后请求。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 82818,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确提出这件灯具退货退款，尺寸不合是退货原因；不是资金到账查询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 82907,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问是否实际发货，属于物流发货状态。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 82953,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "报告显示完成但未收到包裹并要求核实反馈，主问题是配送签收异常；无明确投诉升级。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 83084,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "查询物流运单号，属于运输信息。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 83212,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "地址已变更是背景，当前追问包裹仍送往旧地点的异常，不是新的改地址指令。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 83589,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "以商品未拆封为背景直接提出退货，是当前售后办理诉求。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 83918,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "直接要求退货；实际源会话对应已收货商品不适用，标签符合售后办理。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 84056,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "请求配送联系电话，属于配送联系信息。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 84388,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "确认承运快递公司；较早原会话正在讨论已寄出发票的快递，标签无跨域问题。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 84413,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "明确询问物流显示确认收货的原因，运输签收状态是核心。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 84500,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "请求配送人员联系方式，是物流联系信息。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 84692,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "确认当前商品是否由京东配送，属于承运方查询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 85002,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问明早能否收到快递，是送达时间查询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 85099,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问配送员如何联系收件人，当前没有提出新送货时间修改指令。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 85332,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问另一包裹当前所在地，属于运输进度；无需把同会话已收到的包裹也独立标成订单查询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 85401,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "查询订单对应包裹位置及预计到达时间，二者均为物流查询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 85599,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确想申请售后调节商品色彩，属于实际售后服务请求。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 85648,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "说明未到本地站并询问今日能否送达，属于配送进度与时间。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 85669,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问配送员电话，是配送联系信息。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 85887,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "报告未收到快递，属于配送异常核查；没有退货、取消或投诉指令。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 86004,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "报告物流轨迹未更新，指向运输进展，不是非运输订单字段。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 86269,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问快递还有多久送达，单一物流时效问题。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 86503,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "找不到快递并询问配送员放在哪里，是包裹投递位置查询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 86955,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问配送至给定地区预计何时可收货，属于到达时效查询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 87287,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "明确要求催当前快递，是物流跟进，没有要求提交投诉或更改订单字段。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 87403,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "对具体商品表达退货意愿并请求受理，符合售后办理；未独立问一般规则。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 87646,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确表示想申请退货，属于发起售后申请。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 88506,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "为了自提而查询配送站电话，目标仍是配送联系信息。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 88660,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问已买相机出问题后的维修处理方式，没有要求现在提交一张维修申请。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 89523,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前询问未收货情况下如何申请售后，不是当前直接要求取消订单或查询到账。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 90583,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户明确商品今天已经收到，想更换颜色并咨询申请方式，当前目标是对已收商品办理换货。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root"
+    },
+    {
+      "source_line": 90780,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确向客服提出申请退货，没有只有查询已有进度的表达。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 91428,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "直接要求提供售后服务；该句足以归入服务发起，具体故障仍可后续澄清。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 93855,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "确认微信付款的退款是否返回微信，目标是退款渠道。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 94391,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "说明商品未拆封并明确要求退货，售后申请语义充分。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 95296,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问退货订单的钱是否已经退回，目标是资金状态。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 95798,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问货到付款可否使用斯玛特卡，是支付方式咨询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 96074,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问款项是否按原付款方式退回，是退款渠道确认。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 96182,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户说明鞋子偏大，明确要求换为小一码，属于实际换货申请。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root"
+    },
+    {
+      "source_line": 96255,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "要求为当前这件商品办理退货；另拍一件是处理计划，不是新增购物车意图。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 97002,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "已拒签后询问钱何时退回，当前只查询资金时间。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 97441,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "当前直接诉求为退货重买；前文降价背景未变成询问价保规则的独立问题。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 98068,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问取消既有退货申请的操作入口，不是取消未履约购物订单。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 99121,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "已经确认收货却没有退换货入口，询问售后流程入口异常。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 99514,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确已收到并试穿鞋子，提出申请换大一码，是无歧义的换货申请。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 100371,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问联系售后部门的方法，是服务渠道咨询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 102194,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "明确询问是否支持微信支付，单一支付方式问题。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 102468,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "订单已取消，询问白条额度恢复时间，属于支付额度返还。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 102595,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "明确查询实际付款时间，不是下单时间；原会话用户也对该区别作了纠正。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 103511,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "说明白条付款并询问退款去了哪里，是资金去向。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 103553,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问已取消订单的钱为何没退回，不是当前发起取消。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 104116,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问礼品卡不能支付的原因，属于支付渠道故障。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 104723,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问刚下订单付款是否成功，是支付状态核验。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 104774,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问昨天已取消订单的退款到账时间，取消是已完成背景。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 105359,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确收到规格错误商品并提出退货；询问怎么办属于同一退货目标的办理方式。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 106515,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "只询问退货整体流程，没有另行发起具体退货动作。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 106966,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "明确核实今天的付款是否成功，属于支付状态。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 108992,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问自营商品不能使用E卡付款的原因，属于支付方式限制。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 109836,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问是否支持支付宝，是支付方式咨询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 110135,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "比较先收货再申请与快递员直接处理的售后路径，不是商品属性对比。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 112435,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问货到付款时能否用微信付款，仍是同一支付方式问题。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 112814,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "同时查询退款时间与退款渠道，但二者都属于PAYMENT/QUERY，无漏加跨域标签。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 113385,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "以商品穿不下为依据直接要求退货，支持售后办理标签。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 114915,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "反映实付款与账单不一致，属于支付账务核查。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 115354,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问售后处理为何需要联系厂家，属于售后职责与流程咨询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 116356,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "请求了解如何变更退货寄送方式，属于售后流程，不是正向订单地址修改。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 116478,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "商品已退还后询问白条退款时间，目标是资金返还而不是售后流程。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 134235,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户已尝试安装产品驱动两天仍未解决，当前两次明确申请退货。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root"
+    },
+    {
+      "source_line": 137528,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问退货服务单待客户确认状态如何操作，属于流程状态解释。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 146282,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "音箱A换货已完成；用户现已使用换来的音箱B并不满意，明确要为B申请退货。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root"
+    },
+    {
+      "source_line": 147573,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问换货往返所需处理时间，目标是售后周期而非单个正向包裹轨迹。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 150531,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "报告故障后询问怎么维修，当前是维修路径咨询，尚未要求客服提交申请。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 152286,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "明确询问退货流程怎么走，没有新增的实际办理指令。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 152979,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "退货意愿是背景，当前明确问题是售后按钮缺失；以入口故障咨询为单一标签可接受。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 157747,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "明确查询退货处理进度，不是退款资金到账。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 158549,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问退货完成状态为何未显示，指向服务流程状态。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 161159,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "查询退货流程长期没有进度的原因，没有询问钱何时到账。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 166737,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问再次申请售后服务单的方法，属于流程咨询。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 167817,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "查询已有退货申请为何未处理，不能标成发起新的退货申请。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 171148,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "报告已预约售后安装未履行、无人联系，目标是售后服务跟进；没有明确投诉提交或升级请求。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 172184,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户明确指出录音笔有质量问题，并要求办理退货。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root"
+    },
+    {
+      "source_line": 182728,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "明确已有换货申请，询问取件后的换货流程；不是新换货申请。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 189561,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问既有退货流程误点已解决是否影响取件，核心是售后状态与操作影响。",
+      "reviewer": "independent_agent:/root/annotation_guide"
+    },
+    {
+      "source_line": 191318,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户指出当前商品电量有问题，明确提出换货请求。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root"
+    },
+    {
+      "source_line": 200152,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户说明商品已经损坏，明确希望维修或更换；两个备选处理方式属于同一售后申请意图。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root"
+    }
+  ]
+}

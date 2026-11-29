@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "date": "2026-11-28",
+  "raw_samples": 10000,
+  "test_cases": 214,
+  "domains": 9,
+  "subintents": 17,
+  "distinct_test_sessions": 214,
+  "verbatim": 198,
+  "scenario_extensions": 16,
+  "heldout_raw_rows": 419,
+  "development_raw_rows": 9581,
+  "selected_evaluation_and_builder_tests_passed": 32,
+  "standalone_builder_tests": 20,
+  "lint": "passed",
+  "classifier_predictions_generated": false,
+  "classification_accuracy": null,
+  "intent_dataset_sha256": "5c682f3ba96877cb81720b251caf2a14b974a6650c74fd08ff4c64fdc0680b4c",
+  "builder_sha256": "5e7f6b62658db4059d920606d553f2c07378be79f380f13869027ddd2dfe04d7",
+  "source_and_artifact_audit": "passed",
+  "exact_prompt_overlap": "passed",
+  "source_session_isolation": "passed"
+}

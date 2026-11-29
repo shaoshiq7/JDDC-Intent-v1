@@ -1,0 +1,769 @@
+{
+  "schema_version": "1.0",
+  "reviewed_file": "annotations_remaining.jsonl",
+  "reviewed_annotations_sha256": "8a5700550bb841e50605a843c866a02957641d143805cdd25239967cc87bc6c2",
+  "reviewer": "independent_agent:/root/download_probe",
+  "annotation_author": "/root",
+  "review_method": "Independent AI-assisted semantic review of every final query, its source utterance and preceding source-session context; no classifier inspected or invoked; no human-review claim.",
+  "source_fidelity_check": {
+    "cases": 72,
+    "errors": [],
+    "distinct_source_sessions": 72,
+    "history_check": "Every supplied turn matched the earlier same-session source row, role, and text in parsed.jsonl."
+  },
+  "summary": {
+    "reviewed_cases": 72,
+    "accepted": 72,
+    "change": 0,
+    "verbatim": 56,
+    "adapted": 16,
+    "unresolved_issues": 0
+  },
+  "resolved_issues": [
+    {
+      "source_line": 45387,
+      "initial_issue": "Verbatim source described an already placed new order and recalled a checkout price discrepancy, so a current-cart gold label was ambiguous.",
+      "resolution": "Author changed it into a disclosed scenario extension with an explicit not-yet-placed order and active cart-amount query; final CART/QUERY accepted."
+    },
+    {
+      "source_line": 27485,
+      "initial_issue": "Initial supplied history lacked the earlier mobile-SIM compatibility question.",
+      "resolution": "Author added the genuine prior 27479 mobile-card question and subsequent turns; final PRODUCT/QUERY accepted."
+    },
+    {
+      "source_line": 44307,
+      "initial_issue": "Initial supplied history omitted the actual flower-return rule referred to by 'also'.",
+      "resolution": "Author expanded real preceding context to 44292–44306, including44294 return rule and soap-flower clarification; final POLICY/CONSULT accepted."
+    },
+    {
+      "source_line": 108763,
+      "initial_issue": "The original utterance exactly overlapped an existing prompt example, so the anchor cannot belong to this independent test set.",
+      "resolution": "Author excluded source108763 and replaced it with source141593 from a different source session, without paraphrasing the leaking utterance. Replacement source141593 asks where to perform bank-card binding, an account-linking operation; ACCOUNT/MODIFY accepted after independent source review.",
+      "replacement_source_line": 141593,
+      "replacement_source_dialogue_id": "a91b6a9505d9db49f7f8fe72efcf1f41",
+      "excluded_source_dialogue_id": "825b3dafcb3def6c83d8096b557ee1ec"
+    }
+  ],
+  "cases": [
+    {
+      "source_line": 760,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问原价与优惠后价哪一种作为开票金额，当前目标是开票计价规则。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 1636,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问购物卡发票形式，没有支付执行或订单变更请求，开票规则标签成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 2996,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前问七天无理由是否仍适用，是退货资格规则；没有再次发起退货操作。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 3749,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前确认运费险及免费退货条件；前文继续配送请求是背景，不应续算当前意图。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 4180,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "明确询问优惠券是否可叠加，属于促销规则。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 5025,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前问符合七天无理由条件的商品是否可直接退，关注资格规则；先前售后进度不是当前问题。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 5490,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "假设下单与延迟发货，问发票日期取值；发货只是开票规则问题的条件。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 5658,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "保价一词可能歧义，但真实较早的“刚买了就降价”已消除，属于价格保护政策。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 7093,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "问发票遗失后的补开办法，属于发票规则及办理规则咨询。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 12768,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "问手机品类是否适用无理由退货；在既有售后语境仍是资格条件确认，没有新的申请。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 23206,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前确认是否支持七天无理由退货，与早前快递询问分开，政策标签成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 37486,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "问价保覆盖时长，属于期限规则；早前退款到款信息不是当前意图。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 44307,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "补充后的真实历史含44294签收不能退的规则、44302肥皂花和44306否认真花，当前问该规则是否适用，政策标签明确。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 56540,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前问题是运费险与上门取件额外费用的关系，属于费用承担规则而非提交取件申请。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 60621,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "要求解释不支持无理由退货的含义，属于政策解释；未发起质量退货。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 69522,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "明确问用过的牙刷是否符合无理由退货，属于商品使用状态对退货资格的影响规则。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 73083,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "虽此前有催发货，但当前明确问“规定最晚几日”，是通用履约期限规则，无需额外加物流标签。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 100096,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "问无理由退货期间起算点，政策时限规则成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 101346,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问平台运费规则是否改变，未查询某订单运费金额或物流轨迹。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 114979,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "问无理由退货由谁承担运费，是退货费用规则。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 68650,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "当前明确查询个人账户余额，退款到款是前文背景，不应以PAYMENT覆盖当前账户查询。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 72500,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "报告账号存在风险的状态提示，寻求账户访问问题解释，没有明示修改请求。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 71196,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "直接查询本人的会员到期状态。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 26759,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问会员包含的畅读VIP权益是否仍有效，属于会员账户权益查询。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 74900,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "查询本人会员可享服务，账户会员权益标签成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 75032,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "查询续费赠送月份未显示的账户状态，没有请求退款或更改资料。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 84642,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "查询续费会员赠送时长是否生效，会员状态查询成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 105620,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问E卡不能绑定的原因，当前是绑定故障咨询而不是命令新增绑定，接受ACCOUNT/QUERY。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 204329,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "明确表达修改支付密码的目标；支付密码属于账户凭据，不能因“支付”一词归PAYMENT。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 194569,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "要求取消登录密码找回申诉，主动改变账户安全流程状态；归ACCOUNT/MODIFY。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 210788,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "询问如何开启电脑登录手机验证，目标为修改账户验证设置。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 211823,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "明确要求账户更换手机号，不是既有订单联系电话修改。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 141593,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "询问在哪里进行银行卡绑定，当前目标是进入账户关联资料的绑定操作，属于ACCOUNT/MODIFY；不是查询现有银行卡资料或支付交易。原文即为该请求且是该会话第一条用户发言，无需编造历史。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 85800,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "已在忘记密码流程中尝试重置支付密码，旧卡验证障碍不改变重置凭据这一目标，MODIFY成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 14,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "当前问零食是否有库存，真实历史明确有货先发的背景；不是再次问何时发货。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 2810,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "前一真实用户链接明确商品，当前问南宁区域库存；商品查询成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 3482,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "对比的是两个商品链接库存显示的不同，未要求商品性能选择比较；当前库存状态查询成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 4020,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "当前明确问是否全部有货，历史有现货及订单信息；不把先前送达时间继承为当前物流请求。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 5875,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问包在重庆是否有库存，订单号仅用于锚定商品，不构成订单状态查询。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 6925,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "“会有货”明确指恢复库存，首条源用户发言无较早上下文可补；可作为库存咨询，未标注具体商品槽位。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 12560,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "当前问本地有无库存，即使前文问过发货，库存仍为当前可独立回答的问题。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 14162,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "报告商品有货/无货显示切换，商品库存状态查询成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 20292,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "前文曾询问出库，但当前单独问沈阳是否有货，是区域库存查询。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 20643,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "真实历史保留套装商品链接，当前问套装库存，商品查询成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 23952,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "要求确认仓库是否有货，前文采购等待是背景；当前没有新的送达或发货时间请求。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 27485,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "修订history已补入27479“能不能用移动卡”，支持当前“只能用联通吗”的网络兼容性问题，PRODUCT/QUERY成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 31450,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "问同款不同颜色价格为何差别大，侧重售价解释而非要求在明确两个选项间做选择比较，接受PRODUCT/QUERY。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 97800,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "问所需电池型号及购买处，属于配件规格/适配性，不是商品损坏诊断或售后申请。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 98129,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "直接比较米兔与小寻两种手表，COMPARE成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 107069,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "明确比较同一iPhone商品的公开版与白条版选项，虽涉及购买版本也有明确商品选项比较。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 179900,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "真实前文给出GWG型号，当前问ADR后缀区别，属于型号选项比较；没有补造被脱敏的型号数值。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 190011,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "明确比较路由器两种g规格/频段选项，属于商品选项差异；收到商品不自动转为售后。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 198556,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "明确问两种D系列型号的区别；被脱敏后的两个占位型号不宜补造值，但比较意图仍清楚。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 32818,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "最终问题明确比较合成与全合成机油；源前文32812确有机油场景。已如实说明从标题质疑扩展为对比请求，只能计adapted。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 11720,
+      "reviewed_label_keys": [
+        "CART/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "源前文问提交订单页面，当前明确不能提交并退回购物车，尚未下单；属于购物车结算故障，没有支付扣款或物流追踪请求。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 45387,
+      "reviewed_label_keys": [
+        "CART/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "修订后明确“还没有下单”并请求检查购物车结算金额，当前CART/QUERY成立；已明确记录从源已下新单回述价差改为未下单的时间线扩展。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 106248,
+      "reviewed_label_keys": [
+        "CART/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "比较的是购物车与付款页面可选配送时段，尚无已发货包裹或支付失败请求，属于结算选项状态问题。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 133381,
+      "reviewed_label_keys": [
+        "CART/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确请求查看购物车商品列表；source仅说明在购物车里，新增查看请求已标明scenario_extension，不能称源文直接查询。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 151366,
+      "reviewed_label_keys": [
+        "CART/ADD"
+      ],
+      "verdict": "accept",
+      "reason": "真实历史说明两件不同颜色商品的购买目标，当前确认分别加入购物车的方法，ADD成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 32752,
+      "reviewed_label_keys": [
+        "CART/ADD"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确请求加一台擦地机到购物车；源商品及购物车场景真实，新增数量与添加操作已作为场景扩展声明。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 88198,
+      "reviewed_label_keys": [
+        "CART/ADD"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确请求再添加一张京东卡；源含购物车里的多张京东卡，新增添加操作已作为场景扩展声明。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 46540,
+      "reviewed_label_keys": [
+        "CART/REMOVE"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确未下单且请求移除误加收据，REMOVE成立；源为已买错后换货，时间线及操作改变已完整披露。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 148418,
+      "reviewed_label_keys": [
+        "CART/REMOVE"
+      ],
+      "verdict": "accept",
+      "reason": "最终要求将相机从购物车删除；源为购物车相机白条咨询，新增放弃购买和删除行为已披露为场景扩展。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 72282,
+      "reviewed_label_keys": [
+        "CART/REMOVE"
+      ],
+      "verdict": "accept",
+      "reason": "最终当前唯一操作是移除购物车商品；源只有加入时剩一件库存，新无货状态及移除请求作为扩展披露，不可算原句。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 84681,
+      "reviewed_label_keys": [
+        "COMPLAINT/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "最终当前明确登记质量投诉，不含新的换货操作；源为若换来仍坏才投诉的条件句，改成当前投诉这一语义变化已如实披露。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 26051,
+      "reviewed_label_keys": [
+        "COMPLAINT/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确登记客服服务投诉；源前文确有价格比对及差价追问，新增正式投诉已披露，投诉标签仅针对改写后问题。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 61595,
+      "reviewed_label_keys": [
+        "COMPLAINT/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确要求登记并升级购物服务投诉；源会员不满及不再购买本身不是投诉，新增投诉已如实标为扩展。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 41238,
+      "reviewed_label_keys": [
+        "COMPLAINT/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确要求登记配送违约投诉，未另请求查轨迹或催件；源准时达延误场景和新增投诉均有披露。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 76433,
+      "reviewed_label_keys": [
+        "COMPLAINT/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "最终只要求登记退货联系故障投诉，先前改址和不能退货是背景；新增正式投诉已披露为扩展。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 134326,
+      "reviewed_label_keys": [
+        "COMPLAINT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "源已有投诉但当前请求撤销，最终改为查询已提交投诉的进度；目标变化已明确标为扩展，改写后QUERY成立。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 90539,
+      "reviewed_label_keys": [
+        "COMPLAINT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "源仅表达客服答复无用，不支持直接标投诉；最终新增已提交投诉的假设并查询受理状态，已明确披露为场景扩展，QUERY仅适用于改写问题。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    },
+    {
+      "source_line": 138764,
+      "reviewed_label_keys": [
+        "COMPLAINT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "源为会员运费券扣减不满；最终新增已提交投诉的假设并查询处理结果，扩展记录诚实，QUERY仅适用于改写后文本。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched"
+    }
+  ]
+}

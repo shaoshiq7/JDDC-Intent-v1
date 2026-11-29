@@ -1,0 +1,75 @@
+{
+  "artifact_hashes": {
+    "development_pool.jsonl": "08df934eb02713a9141ed4d6f2b1834b5c4de1078f6ccc9e85f0cbab54663122",
+    "heldout_source_pool.jsonl": "091e4a34a0fe335476162fb6f5bb98fa9c8fc86e384229865b6e597f182f2e18",
+    "intent_test.jsonl": "5c682f3ba96877cb81720b251caf2a14b974a6650c74fd08ff4c64fdc0680b4c",
+    "raw_sample.jsonl": "3ceac60e0391424d4495d19ea40989a1759795a69c9d1bfe7f8a956fd6f0e71b"
+  },
+  "classifier_invoked": false,
+  "coverage": {
+    "count_definition": "Label incidence counts; a multi-intent case contributes to every assigned label",
+    "domain_count": 9,
+    "domain_label_counts": {
+      "ACCOUNT": 14,
+      "AFTER_SALES": 44,
+      "CART": 10,
+      "COMPLAINT": 8,
+      "LOGISTICS": 24,
+      "ORDER": 54,
+      "PAYMENT": 20,
+      "POLICY": 20,
+      "PRODUCT": 20
+    },
+    "missing_sub_intents": [],
+    "multi_intent_cases": 0,
+    "sub_intent_count": 17,
+    "sub_intent_label_counts": {
+      "ACCOUNT/MODIFY": 6,
+      "ACCOUNT/QUERY": 8,
+      "AFTER_SALES/APPLY": 22,
+      "AFTER_SALES/CONSULT": 22,
+      "CART/ADD": 3,
+      "CART/QUERY": 4,
+      "CART/REMOVE": 3,
+      "COMPLAINT/APPLY": 5,
+      "COMPLAINT/QUERY": 3,
+      "LOGISTICS/QUERY": 24,
+      "ORDER/CANCEL": 18,
+      "ORDER/MODIFY": 18,
+      "ORDER/QUERY": 18,
+      "PAYMENT/QUERY": 20,
+      "POLICY/CONSULT": 20,
+      "PRODUCT/COMPARE": 6,
+      "PRODUCT/QUERY": 14
+    },
+    "transformation_counts": {
+      "adapted": 16,
+      "verbatim": 198
+    }
+  },
+  "development_pool_size": 9581,
+  "heldout_source_pool_size": 419,
+  "history_source_match": "passed",
+  "manifest_sha256": "c60d5615998f5c6f4e188c2bf4926056a699e82057302a9b8da7bd51526230dd",
+  "normalized_query_deduplication": "passed",
+  "prediction_metrics": null,
+  "prompt_leakage": {
+    "check_scope": "Exact normalized test original/final query; source ID and dialogue ID include all original rows in held-out sessions",
+    "heldout_full_source_rows_checked": 4267,
+    "heldout_sessions_checked": 214,
+    "prompt_records_checked": 955,
+    "semantic_paraphrase_leakage": "Not measured by exact checks; independent annotation review is recorded separately",
+    "status": "passed"
+  },
+  "sample_size": 10000,
+  "sample_source_re_read": "passed",
+  "sample_unit": "distinct normalized original user utterance",
+  "sampling_method": "coverage_enriched_sample",
+  "session_disjointness": "passed",
+  "source_query_match": "passed",
+  "source_role_check": "passed",
+  "status": "passed",
+  "test_anchor_inclusion": "passed",
+  "test_size": 214,
+  "test_unique_session_count": 214
+}

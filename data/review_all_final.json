@@ -1,0 +1,2297 @@
+{
+  "date": "2026-11-28",
+  "method": "AI-assisted semantic annotation with independent agent review; no human annotation claimed",
+  "annotation_sha256": "3442ce360b89790cac0d8b1ccc9725701f0e3d68025849eabccbaa1d83b583ad",
+  "reviewed_cases": 214,
+  "accepted_cases": 214,
+  "unresolved_cases": 0,
+  "reviewers_are_ai_agents": true,
+  "human_annotation_claimed": false,
+  "classifier_invoked_for_labeling": false,
+  "reviews": [
+    {
+      "source_line": 14,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "当前问零食是否有库存，真实历史明确有货先发的背景；不是再次问何时发货。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "直接请求取消当前订单，未涉及售后服务单撤销或购物车删除。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 524,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 760,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问原价与优惠后价哪一种作为开票金额，当前目标是开票计价规则。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "询问已购安装服务为何未出现在订单，当前核查的是订单包含的服务项目；没有新安装申请。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 797,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 1636,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问购物卡发票形式，没有支付执行或订单变更请求，开票规则标签成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "直接请求查当前订单，未指明独立的配送、支付或售后任务，订单查询成立。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 1678,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "虽然商品已发出，用户仍明确要求取消未履约订单；发货只是背景。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 2253,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 2810,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "前一真实用户链接明确商品，当前问南宁区域库存；商品查询成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 2996,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前问七天无理由是否仍适用，是退货资格规则；没有再次发起退货操作。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 3482,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "对比的是两个商品链接库存显示的不同，未要求商品性能选择比较；当前库存状态查询成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 3749,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前确认运费险及免费退货条件；前文继续配送请求是背景，不应续算当前意图。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 4020,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "当前明确问是否全部有货，历史有现货及订单信息；不把先前送达时间继承为当前物流请求。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 4180,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "明确询问优惠券是否可叠加，属于促销规则。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "直接提出修改该订单地址，已有订单对象与变更动作清晰。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 4553,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 5025,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前问符合七天无理由条件的商品是否可直接退，关注资格规则；先前售后进度不是当前问题。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 5490,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "假设下单与延迟发货，问发票日期取值；发货只是开票规则问题的条件。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 5658,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "保价一词可能歧义，但真实较早的“刚买了就降价”已消除，属于价格保护政策。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 5875,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问包在重庆是否有库存，订单号仅用于锚定商品，不构成订单状态查询。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "较早历史明确尚未收到货，当前确认取消订单操作，属于未履约交易取消。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 6287,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 6925,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "“会有货”明确指恢复库存，首条源用户发言无较早上下文可补；可作为库存咨询，未标注具体商品槽位。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 7093,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "问发票遗失后的补开办法，属于发票规则及办理规则咨询。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "商品仍在自提点且用户不再需要，当前请求是取消尚未领取的订单。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 8727,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "咨询变更当前赠品订单地址对主商品的影响，属于具体订单字段变更能力的咨询。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 9476,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "明确要改变该单的派送地址；派送一词并未将目标变成物流轨迹查询。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 9704,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "查询对象明确为订单登记的电话，未要求账户资料变更或更换号码。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 10168,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "询问当前订单能否改地址，属于订单修改可行性。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 10465,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "运输中是修改条件，唯一正在请求的动作仍为变更收件地址。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 10937,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "要求核对刚提交订单的收货地址，仅查询字段，没有变更指令。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 11080,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 11720,
+      "reviewed_label_keys": [
+        "CART/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "源前文问提交订单页面，当前明确不能提交并退回购物车，尚未下单；属于购物车结算故障，没有支付扣款或物流追踪请求。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "以脱敏订单编号指定一笔订单，请求修改送货时间；无须编造新的时间槽位。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 12065,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "明确要求变更一个订单的地址，不涉及账户默认地址。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 12175,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 12560,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "当前问本地有无库存，即使前文问过发货，库存仍为当前可独立回答的问题。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "说明订单地址选错并询问更改，直接支持订单地址修改。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 12678,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 12768,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "问手机品类是否适用无理由退货；在既有售后语境仍是资格条件确认，没有新的申请。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "商品买错后明确要求取消订单，没有已收货退换修事实。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 13296,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "询问订单包含多少件商品，属于订单明细数量核查。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 13775,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 14162,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "报告商品有货/无货显示切换，商品库存状态查询成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "手机号被明确限定在订单中，属于订单字段查询。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 14906,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "当前要求在配送途中改送苏州，运输背景不增加独立物流查询标签。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 14955,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "商家未发货，当前要求取消交易；退款是取消结果，没有额外的资金到账查询。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 15226,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "请求查询一笔订单，当前文字已支持ORDER/QUERY。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 15874,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "询问指定订单能否单独取消，订单取消动作明确。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 16102,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "询问订单现在的状态；开头表情脱敏字符不构成其他业务请求。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 17507,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "询问现在是否可取消当前订单，而非查询既有取消结果。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 17576,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "选错商品后直接要求取消订单，取消对象并非购物车。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 17986,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "请求纠正地址和收货人，两字段属于同一订单修改动作。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 18000,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "要求取消所有订单，多笔对象共享同一取消动作，只需一个意图对。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 18160,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "真实较早历史明确对象为第二次新建订单，当前确认应取消它，不是撤回退货申请。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 18439,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "询问既有订单是否处于缺货状态，而非询问某款商品的通用库存。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 18538,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "较早真实历史说明用户已选择送货时间，当前追问能否改该时间，支持订单修改。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 19468,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 20292,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "前文曾询问出库，但当前单独问沈阳是否有货，是区域库存查询。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 20643,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "真实历史保留套装商品链接，当前问套装库存，商品查询成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "直接表达要取消当前订单，没有否定或撤销取消。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 20786,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "明确查当前订单；文字没有另行要求查运输轨迹或取消订单。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 21475,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "尚未发货的背景下询问取消方法，符合未履约订单取消。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 21994,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "当前独立询问逾期后如何取消订单；较早运输讨论没有在本句形成另一活动查询。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 22763,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "询问自己订单的当前情况，当前输入没有支持更窄的配送或付款意图。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 23041,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 23206,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前确认是否支持七天无理由退货，与早前快递询问分开，政策标签成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "目标是订单金额字段，不是支付是否成功或退款资金到账。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 23214,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "请求核查脱敏编号对应订单是否遗漏，属于订单存在性或处理情况核查。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 23694,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "已另行在线购买是背景，当前请求取消货到付款的重复订单。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 23862,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 23952,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "要求确认仓库是否有货，前文采购等待是背景；当前没有新的送达或发货时间请求。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "明确要求现在取消该订单，未附带其他独立业务请求。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 25092,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 26051,
+      "reviewed_label_keys": [
+        "COMPLAINT/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确登记客服服务投诉；源前文确有价格比对及差价追问，新增正式投诉已披露，投诉标签仅针对改写后问题。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 26759,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问会员包含的畅读VIP权益是否仍有效，属于会员账户权益查询。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "明确要求查看订单状态，只有订单查询动作。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 27196,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 27485,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "修订history已补入27479“能不能用移动卡”，支持当前“只能用联通吗”的网络兼容性问题，PRODUCT/QUERY成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "担心回老家前无法收货的背景下询问取消可行性，活动请求是取消订单。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 28111,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "追问此前要求的收货人和电话为何未改，仍在推进既有订单字段变更。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 28587,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "请求查看该订单的收件信息，没有要求改变收件字段。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 29766,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "要求把已选择的配送时段改成另一时段；占位符保留但不妨碍识别变更意图。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 30773,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 31450,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "问同款不同颜色价格为何差别大，侧重售价解释而非要求在明确两个选项间做选择比较，接受PRODUCT/QUERY。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "请求修改当前订单上的号码字段，意图层面为订单修改；不需借后文补造号码值。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 31454,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "明确请求更换收货地点并保留收货人，是对既有订单收货字段的变更。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 32227,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "reason": "询问能否先取消再重拍；重拍是之后的计划，不应扩展为购物车或商品意图。",
+      "reviewed_label_keys": [
+        "ORDER/CANCEL"
+      ],
+      "source_line": 32645,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 32752,
+      "reviewed_label_keys": [
+        "CART/ADD"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确请求加一台擦地机到购物车；源商品及购物车场景真实，新增数量与添加操作已作为场景扩展声明。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 32818,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "最终问题明确比较合成与全合成机油；源前文32812确有机油场景。已如实说明从标题质疑扩展为对比请求，只能计adapted。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "怀疑联系电话填错但当前只请求查原登记号码，不能把潜在后续修改提前标入。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 35165,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 37486,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "问价保覆盖时长，属于期限规则；早前退款到款信息不是当前意图。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 41238,
+      "reviewed_label_keys": [
+        "COMPLAINT/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确要求登记配送违约投诉，未另请求查轨迹或催件；源准时达延误场景和新增投诉均有披露。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 44307,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "补充后的真实历史含44294签收不能退的规则、44302肥皂花和44306否认真花，当前问该规则是否适用，政策标签明确。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 45387,
+      "reviewed_label_keys": [
+        "CART/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "修订后明确“还没有下单”并请求检查购物车结算金额，当前CART/QUERY成立；已明确记录从源已下新单回述价差改为未下单的时间线扩展。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 46540,
+      "reviewed_label_keys": [
+        "CART/REMOVE"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确未下单且请求移除误加收据，REMOVE成立；源为已买错后换货，时间线及操作改变已完整披露。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 56540,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前问题是运费险与上门取件额外费用的关系，属于费用承担规则而非提交取件申请。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "询问订单为何处于暂停状态，核查对象是订单处理状态。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 56862,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 60621,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "要求解释不支持无理由退货的含义，属于政策解释；未发起质量退货。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 61595,
+      "reviewed_label_keys": [
+        "COMPLAINT/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确要求登记并升级购物服务投诉；源会员不满及不再购买本身不是投诉，新增投诉已如实标为扩展。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "询问自己的订单无法查到的原因，属于订单检索或存在性问题。",
+      "reviewed_label_keys": [
+        "ORDER/QUERY"
+      ],
+      "source_line": 62288,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 68650,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "当前明确查询个人账户余额，退款到款是前文背景，不应以PAYMENT覆盖当前账户查询。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "明确指定订单联系号码的修改，区别于账户绑定手机修改。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 69461,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 69522,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "明确问用过的牙刷是否符合无理由退货，属于商品使用状态对退货资格的影响规则。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 71196,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "直接查询本人的会员到期状态。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 72282,
+      "reviewed_label_keys": [
+        "CART/REMOVE"
+      ],
+      "verdict": "accept",
+      "reason": "最终当前唯一操作是移除购物车商品；源只有加入时剩一件库存，新无货状态及移除请求作为扩展披露，不可算原句。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 72500,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "报告账号存在风险的状态提示，寻求账户访问问题解释，没有明示修改请求。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 73083,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "虽此前有催发货，但当前明确问“规定最晚几日”，是通用履约期限规则，无需额外加物流标签。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "已支付是条件，当前询问的是订单地址是否可修改，并未查询支付交易。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 74392,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 74900,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "查询本人会员可享服务，账户会员权益标签成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 75032,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "查询续费赠送月份未显示的账户状态，没有请求退款或更改资料。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 76433,
+      "reviewed_label_keys": [
+        "COMPLAINT/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "最终只要求登记退货联系故障投诉，先前改址和不能退货是背景；新增正式投诉已披露为扩展。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "reason": "直接询问是否可以修改订单地址，业务对象与动作清晰。",
+      "reviewed_label_keys": [
+        "ORDER/MODIFY"
+      ],
+      "source_line": 78050,
+      "verdict": "accept",
+      "reviewer": "independent_agent:jddc_source_audit",
+      "annotation_group": "order"
+    },
+    {
+      "source_line": 81703,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问配送站点位置，是配送信息查询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 82407,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问货物预计到达时间，目标是物流到达。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 82427,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确请客服代为重新申请退货退款，是实际提交售后请求。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 82818,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确提出这件灯具退货退款，尺寸不合是退货原因；不是资金到账查询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 82907,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问是否实际发货，属于物流发货状态。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 82953,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "报告显示完成但未收到包裹并要求核实反馈，主问题是配送签收异常；无明确投诉升级。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 83084,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "查询物流运单号，属于运输信息。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 83212,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "地址已变更是背景，当前追问包裹仍送往旧地点的异常，不是新的改地址指令。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 83589,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "以商品未拆封为背景直接提出退货，是当前售后办理诉求。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 83918,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "直接要求退货；实际源会话对应已收货商品不适用，标签符合售后办理。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 84056,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "请求配送联系电话，属于配送联系信息。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 84388,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "确认承运快递公司；较早原会话正在讨论已寄出发票的快递，标签无跨域问题。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 84413,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "明确询问物流显示确认收货的原因，运输签收状态是核心。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 84500,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "请求配送人员联系方式，是物流联系信息。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 84642,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "查询续费会员赠送时长是否生效，会员状态查询成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 84681,
+      "reviewed_label_keys": [
+        "COMPLAINT/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "最终当前明确登记质量投诉，不含新的换货操作；源为若换来仍坏才投诉的条件句，改成当前投诉这一语义变化已如实披露。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 84692,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "确认当前商品是否由京东配送，属于承运方查询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 85002,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问明早能否收到快递，是送达时间查询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 85099,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问配送员如何联系收件人，当前没有提出新送货时间修改指令。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 85332,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问另一包裹当前所在地，属于运输进度；无需把同会话已收到的包裹也独立标成订单查询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 85401,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "查询订单对应包裹位置及预计到达时间，二者均为物流查询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 85599,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确想申请售后调节商品色彩，属于实际售后服务请求。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 85648,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "说明未到本地站并询问今日能否送达，属于配送进度与时间。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 85669,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问配送员电话，是配送联系信息。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 85800,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "已在忘记密码流程中尝试重置支付密码，旧卡验证障碍不改变重置凭据这一目标，MODIFY成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 85887,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "报告未收到快递，属于配送异常核查；没有退货、取消或投诉指令。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 86004,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "报告物流轨迹未更新，指向运输进展，不是非运输订单字段。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 86269,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问快递还有多久送达，单一物流时效问题。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 86503,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "找不到快递并询问配送员放在哪里，是包裹投递位置查询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 86955,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问配送至给定地区预计何时可收货，属于到达时效查询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 87287,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "明确要求催当前快递，是物流跟进，没有要求提交投诉或更改订单字段。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 87403,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "对具体商品表达退货意愿并请求受理，符合售后办理；未独立问一般规则。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 87646,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确表示想申请退货，属于发起售后申请。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 88198,
+      "reviewed_label_keys": [
+        "CART/ADD"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确请求再添加一张京东卡；源含购物车里的多张京东卡，新增添加操作已作为场景扩展声明。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 88506,
+      "reviewed_label_keys": [
+        "LOGISTICS/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "为了自提而查询配送站电话，目标仍是配送联系信息。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 88660,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问已买相机出问题后的维修处理方式，没有要求现在提交一张维修申请。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 89523,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "当前询问未收货情况下如何申请售后，不是当前直接要求取消订单或查询到账。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 90539,
+      "reviewed_label_keys": [
+        "COMPLAINT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "源仅表达客服答复无用，不支持直接标投诉；最终新增已提交投诉的假设并查询受理状态，已明确披露为场景扩展，QUERY仅适用于改写问题。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 90583,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户明确商品今天已经收到，想更换颜色并咨询申请方式，当前目标是对已收商品办理换货。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 90780,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确向客服提出申请退货，没有只有查询已有进度的表达。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 91428,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "直接要求提供售后服务；该句足以归入服务发起，具体故障仍可后续澄清。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 93855,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "确认微信付款的退款是否返回微信，目标是退款渠道。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 94391,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "说明商品未拆封并明确要求退货，售后申请语义充分。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 95296,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问退货订单的钱是否已经退回，目标是资金状态。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 95798,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问货到付款可否使用斯玛特卡，是支付方式咨询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 96074,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问款项是否按原付款方式退回，是退款渠道确认。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 96182,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户说明鞋子偏大，明确要求换为小一码，属于实际换货申请。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 96255,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "要求为当前这件商品办理退货；另拍一件是处理计划，不是新增购物车意图。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 97002,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "已拒签后询问钱何时退回，当前只查询资金时间。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 97441,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "当前直接诉求为退货重买；前文降价背景未变成询问价保规则的独立问题。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 97800,
+      "reviewed_label_keys": [
+        "PRODUCT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "问所需电池型号及购买处，属于配件规格/适配性，不是商品损坏诊断或售后申请。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 98068,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问取消既有退货申请的操作入口，不是取消未履约购物订单。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 98129,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "直接比较米兔与小寻两种手表，COMPARE成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 99121,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "已经确认收货却没有退换货入口，询问售后流程入口异常。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 99514,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确已收到并试穿鞋子，提出申请换大一码，是无歧义的换货申请。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 100096,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "问无理由退货期间起算点，政策时限规则成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 100371,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问联系售后部门的方法，是服务渠道咨询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 101346,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问平台运费规则是否改变，未查询某订单运费金额或物流轨迹。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 102194,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "明确询问是否支持微信支付，单一支付方式问题。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 102468,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "订单已取消，询问白条额度恢复时间，属于支付额度返还。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 102595,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "明确查询实际付款时间，不是下单时间；原会话用户也对该区别作了纠正。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 103511,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "说明白条付款并询问退款去了哪里，是资金去向。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 103553,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问已取消订单的钱为何没退回，不是当前发起取消。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 104116,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问礼品卡不能支付的原因，属于支付渠道故障。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 104723,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问刚下订单付款是否成功，是支付状态核验。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 104774,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问昨天已取消订单的退款到账时间，取消是已完成背景。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 105359,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "明确收到规格错误商品并提出退货；询问怎么办属于同一退货目标的办理方式。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 105620,
+      "reviewed_label_keys": [
+        "ACCOUNT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问E卡不能绑定的原因，当前是绑定故障咨询而不是命令新增绑定，接受ACCOUNT/QUERY。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 106248,
+      "reviewed_label_keys": [
+        "CART/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "比较的是购物车与付款页面可选配送时段，尚无已发货包裹或支付失败请求，属于结算选项状态问题。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 106515,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "只询问退货整体流程，没有另行发起具体退货动作。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 106966,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "明确核实今天的付款是否成功，属于支付状态。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 107069,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "明确比较同一iPhone商品的公开版与白条版选项，虽涉及购买版本也有明确商品选项比较。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 108992,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问自营商品不能使用E卡付款的原因，属于支付方式限制。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 109836,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问是否支持支付宝，是支付方式咨询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 110135,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "比较先收货再申请与快递员直接处理的售后路径，不是商品属性对比。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 112435,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "询问货到付款时能否用微信付款，仍是同一支付方式问题。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 112814,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "同时查询退款时间与退款渠道，但二者都属于PAYMENT/QUERY，无漏加跨域标签。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 113385,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "以商品穿不下为依据直接要求退货，支持售后办理标签。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 114915,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "反映实付款与账单不一致，属于支付账务核查。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 114979,
+      "reviewed_label_keys": [
+        "POLICY/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "问无理由退货由谁承担运费，是退货费用规则。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 115354,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问售后处理为何需要联系厂家，属于售后职责与流程咨询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 116356,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "请求了解如何变更退货寄送方式，属于售后流程，不是正向订单地址修改。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 116478,
+      "reviewed_label_keys": [
+        "PAYMENT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "商品已退还后询问白条退款时间，目标是资金返还而不是售后流程。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 133381,
+      "reviewed_label_keys": [
+        "CART/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "最终明确请求查看购物车商品列表；source仅说明在购物车里，新增查看请求已标明scenario_extension，不能称源文直接查询。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 134235,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户已尝试安装产品驱动两天仍未解决，当前两次明确申请退货。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 134326,
+      "reviewed_label_keys": [
+        "COMPLAINT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "源已有投诉但当前请求撤销，最终改为查询已提交投诉的进度；目标变化已明确标为扩展，改写后QUERY成立。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 137528,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问退货服务单待客户确认状态如何操作，属于流程状态解释。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 138764,
+      "reviewed_label_keys": [
+        "COMPLAINT/QUERY"
+      ],
+      "verdict": "accept",
+      "reason": "源为会员运费券扣减不满；最终新增已提交投诉的假设并查询处理结果，扩展记录诚实，QUERY仅适用于改写后文本。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 141593,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "询问在哪里进行银行卡绑定，当前目标是进入账户关联资料的绑定操作，属于ACCOUNT/MODIFY；不是查询现有银行卡资料或支付交易。原文即为该请求且是该会话第一条用户发言，无需编造历史。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 146282,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "音箱A换货已完成；用户现已使用换来的音箱B并不满意，明确要为B申请退货。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 147573,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问换货往返所需处理时间，目标是售后周期而非单个正向包裹轨迹。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 148418,
+      "reviewed_label_keys": [
+        "CART/REMOVE"
+      ],
+      "verdict": "accept",
+      "reason": "最终要求将相机从购物车删除；源为购物车相机白条咨询，新增放弃购买和删除行为已披露为场景扩展。",
+      "reviewed_transformation": "adapted",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 150531,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "报告故障后询问怎么维修，当前是维修路径咨询，尚未要求客服提交申请。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 151366,
+      "reviewed_label_keys": [
+        "CART/ADD"
+      ],
+      "verdict": "accept",
+      "reason": "真实历史说明两件不同颜色商品的购买目标，当前确认分别加入购物车的方法，ADD成立。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 152286,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "明确询问退货流程怎么走，没有新增的实际办理指令。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 152979,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "退货意愿是背景，当前明确问题是售后按钮缺失；以入口故障咨询为单一标签可接受。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 157747,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "明确查询退货处理进度，不是退款资金到账。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 158549,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问退货完成状态为何未显示，指向服务流程状态。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 161159,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "查询退货流程长期没有进度的原因，没有询问钱何时到账。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 166737,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问再次申请售后服务单的方法，属于流程咨询。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 167817,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "查询已有退货申请为何未处理，不能标成发起新的退货申请。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 171148,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "报告已预约售后安装未履行、无人联系，目标是售后服务跟进；没有明确投诉提交或升级请求。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 172184,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户明确指出录音笔有质量问题，并要求办理退货。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 179900,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "真实前文给出GWG型号，当前问ADR后缀区别，属于型号选项比较；没有补造被脱敏的型号数值。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 182728,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "明确已有换货申请，询问取件后的换货流程；不是新换货申请。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 189561,
+      "reviewed_label_keys": [
+        "AFTER_SALES/CONSULT"
+      ],
+      "verdict": "accept",
+      "reason": "询问既有退货流程误点已解决是否影响取件，核心是售后状态与操作影响。",
+      "reviewer": "independent_agent:/root/annotation_guide",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 190011,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "明确比较路由器两种g规格/频段选项，属于商品选项差异；收到商品不自动转为售后。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 191318,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户指出当前商品电量有问题，明确提出换货请求。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 194569,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "要求取消登录密码找回申诉，主动改变账户安全流程状态；归ACCOUNT/MODIFY。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 198556,
+      "reviewed_label_keys": [
+        "PRODUCT/COMPARE"
+      ],
+      "verdict": "accept",
+      "reason": "明确问两种D系列型号的区别；被脱敏后的两个占位型号不宜补造值，但比较意图仍清楚。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 200152,
+      "reviewed_label_keys": [
+        "AFTER_SALES/APPLY"
+      ],
+      "verdict": "accept",
+      "reason": "用户说明商品已经损坏，明确希望维修或更换；两个备选处理方式属于同一售后申请意图。 主代理独立复核原句及替换理由后接受。",
+      "reviewer": "primary_agent:/root",
+      "annotation_group": "service"
+    },
+    {
+      "source_line": 204329,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "明确表达修改支付密码的目标；支付密码属于账户凭据，不能因“支付”一词归PAYMENT。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 210788,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "询问如何开启电脑登录手机验证，目标为修改账户验证设置。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    },
+    {
+      "source_line": 211823,
+      "reviewed_label_keys": [
+        "ACCOUNT/MODIFY"
+      ],
+      "verdict": "accept",
+      "reason": "明确要求账户更换手机号，不是既有订单联系电话修改。",
+      "reviewed_transformation": "verbatim",
+      "source_fidelity": "matched",
+      "reviewer": "independent_agent:/root/download_probe",
+      "annotation_group": "remaining"
+    }
+  ]
+}

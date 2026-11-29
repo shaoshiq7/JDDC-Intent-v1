@@ -1,0 +1,167 @@
+{
+  "annotation_file": "annotations_service.jsonl",
+  "annotation_method": "AI-assisted semantic annotation with independent agent review; no human annotation claimed",
+  "cross_group_session_check": "No new session overlaps annotations_order, annotations_remaining or retained service cases",
+  "distinct_service_sessions": 88,
+  "final_sha256": "7b11d9c54939cb6f5753205a2a8fda09d40a1dcf10d53fd99021f06052b72a3d",
+  "previous_sha256": "b074658162bc07a469fef0cab3fac88e29ca8b6abde401bd65fe8d7586395352",
+  "primary_label_counts": {
+    "AFTER_SALES/APPLY": 22,
+    "AFTER_SALES/CONSULT": 22,
+    "LOGISTICS/QUERY": 24,
+    "PAYMENT/QUERY": 20
+  },
+  "replacement_count": 7,
+  "replacements": [
+    {
+      "independent_review": "accepted by annotation_guide agent; AI-assisted review, no human annotation claimed",
+      "new": {
+        "expected_intents": [
+          {
+            "action": "APPLY",
+            "primary": "AFTER_SALES"
+          }
+        ],
+        "query": "是有一个音箱A，A质量有问题，申请A换货。A换货已经完成，现在换得到B，但听了一下感觉B不满意，想申请退货。",
+        "session_id": "aeb18a97563193b057c07cdce0ca197f",
+        "source_line": 146282
+      },
+      "old": {
+        "query": "嗯 帮我申请换货吧",
+        "session_id": "6439e53e1afb435557faaa6a312e636a",
+        "source_line": 84664
+      },
+      "reason": "原会话同时被另一条投诉测试使用，替换以保持214个测试会话独立。",
+      "semantic_rationale": "音箱A换货已完成；用户现已使用换来的音箱B并不满意，明确要为B申请退货。"
+    },
+    {
+      "independent_review": "accepted by annotation_guide agent; AI-assisted review, no human annotation claimed",
+      "new": {
+        "expected_intents": [
+          {
+            "action": "APPLY",
+            "primary": "AFTER_SALES"
+          }
+        ],
+        "query": "这个录音笔有质量问题，我需要退货，亲",
+        "session_id": "ce3686579e77f2b830b70261c87888b4",
+        "source_line": 172184
+      },
+      "old": {
+        "query": "那我要求退货，我看了是自营有现货才买的",
+        "session_id": "71e09b3f7fb52c6295f500ca5285ccf5",
+        "source_line": 95467
+      },
+      "reason": "原句来自尚未履约的配送场景，改用已发现商品质量问题后的明确退货请求。",
+      "semantic_rationale": "用户明确指出录音笔有质量问题，并要求办理退货。"
+    },
+    {
+      "independent_review": "accepted by annotation_guide agent; AI-assisted review, no human annotation claimed",
+      "new": {
+        "expected_intents": [
+          {
+            "action": "APPLY",
+            "primary": "AFTER_SALES"
+          }
+        ],
+        "query": "你好请问一下，这款电量有问题，我想换货",
+        "session_id": "e5c2efc1eb17bba3ddb45f716f0a81dd",
+        "source_line": 191318
+      },
+      "old": {
+        "query": "助行器我要退货，昨天己经买了，只要拐杖",
+        "session_id": "78299f0f03aff1917cc485c248e74477",
+        "source_line": 100721
+      },
+      "reason": "原句在原会话中属于快递拦截背景，改用故障后实际换货诉求。",
+      "semantic_rationale": "用户指出当前商品电量有问题，明确提出换货请求。"
+    },
+    {
+      "independent_review": "accepted by annotation_guide agent; AI-assisted review, no human annotation claimed",
+      "new": {
+        "expected_intents": [
+          {
+            "action": "APPLY",
+            "primary": "AFTER_SALES"
+          }
+        ],
+        "query": "您好，申请退货，产品驱动无法安装，耽误两天处理不好，申请退下货",
+        "session_id": "a098f0a986fdfe7916a369ec84a5d638",
+        "source_line": 134235
+      },
+      "old": {
+        "query": "商品申请维修",
+        "session_id": "79593a3a1e63b82153fd778c2fd9925d",
+        "source_line": 101876
+      },
+      "reason": "原句不能区分已有维修单与新申请，改用当前明确发起的退货办理句。",
+      "semantic_rationale": "用户已尝试安装产品驱动两天仍未解决，当前两次明确申请退货。"
+    },
+    {
+      "independent_review": "accepted by annotation_guide agent; AI-assisted review, no human annotation claimed",
+      "new": {
+        "expected_intents": [
+          {
+            "action": "APPLY",
+            "primary": "AFTER_SALES"
+          }
+        ],
+        "query": "鞋子大了。。我想换小一码。。",
+        "session_id": "72ce55cd84327d3dd89a3a1622cb0bf4",
+        "source_line": 96182
+      },
+      "old": {
+        "query": "麻烦直接帮我把这个订单办理退货",
+        "session_id": "79d519c4ca382a7c7751d0aa3976d7dd",
+        "source_line": 102142
+      },
+      "reason": "原句属于未履约取消背景，改用尺码不合后的纯换货办理句，无操作入口疑问。",
+      "semantic_rationale": "用户说明鞋子偏大，明确要求换为小一码，属于实际换货申请。"
+    },
+    {
+      "independent_review": "accepted by annotation_guide agent; AI-assisted review, no human annotation claimed",
+      "new": {
+        "expected_intents": [
+          {
+            "action": "APPLY",
+            "primary": "AFTER_SALES"
+          }
+        ],
+        "query": "坏了，我想维修或者是换",
+        "session_id": "f05d340a32529a2e31cb22a581a83d99",
+        "source_line": 200152
+      },
+      "old": {
+        "query": "帮我退货吧 快递太慢了",
+        "session_id": "81a9bf9e071f06e12e642ac83c0ac130",
+        "source_line": 108224
+      },
+      "reason": "原句由配送过慢触发未履约取消，改用损坏后维修或更换诉求。",
+      "semantic_rationale": "用户说明商品已经损坏，明确希望维修或更换；两个备选处理方式属于同一售后申请意图。"
+    },
+    {
+      "independent_review": "accepted by annotation_guide agent; AI-assisted review, no human annotation claimed",
+      "new": {
+        "expected_intents": [
+          {
+            "action": "APPLY",
+            "primary": "AFTER_SALES"
+          }
+        ],
+        "query": "你好，这个商品我今天收到了，我想更换一个颜色，如何申请退换",
+        "session_id": "6bc2b8b8481243cb2fb01be9f55396ad",
+        "source_line": 90583
+      },
+      "old": {
+        "query": "麻烦帮忙吧红色的连衣裙申请退货这款卖家说这件裙子没货了联系京东客服帮忙退款",
+        "session_id": "8558abc8acc3ae8da0284aa1b5d1ce2a",
+        "source_line": 111284
+      },
+      "reason": "原句属于商家缺货未出库背景，改用明确已收货后的换货请求。",
+      "semantic_rationale": "用户明确商品今天已经收到，想更换颜色并咨询申请方式，当前目标是对已收商品办理换货。"
+    }
+  ],
+  "source_fidelity": "All 88 queries match the exact original user text at their 1-based source_line",
+  "source_sha256": "da864d869818b55642cad0bf6c5ffd1a45333148e922cd1bb16b24a40f3bc68c",
+  "total_cases": 88
+}

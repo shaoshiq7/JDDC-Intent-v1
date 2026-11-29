@@ -1,0 +1,280 @@
+{
+  "annotation": {
+    "input_file": "annotations.jsonl",
+    "input_sha256": "3442ce360b89790cac0d8b1ccc9725701f0e3d68025849eabccbaa1d83b583ad",
+    "label_owner": "EcomCare project taxonomy; not upstream JDDC labels",
+    "method": "AI-assisted semantic annotation with independent agent review; no human annotation claimed",
+    "review_scope": "Semantic review is supplied by the annotation authors; this tool validates structural and source contracts",
+    "status": "adjudicated"
+  },
+  "artifacts": {
+    "development_pool.jsonl": {
+      "byte_count": 5158201,
+      "rows": 9581,
+      "sha256": "08df934eb02713a9141ed4d6f2b1834b5c4de1078f6ccc9e85f0cbab54663122"
+    },
+    "heldout_source_pool.jsonl": {
+      "byte_count": 234084,
+      "rows": 419,
+      "sha256": "091e4a34a0fe335476162fb6f5bb98fa9c8fc86e384229865b6e597f182f2e18"
+    },
+    "intent_test.jsonl": {
+      "byte_count": 230637,
+      "rows": 214,
+      "sha256": "5c682f3ba96877cb81720b251caf2a14b974a6650c74fd08ff4c64fdc0680b4c"
+    },
+    "raw_sample.jsonl": {
+      "byte_count": 5392285,
+      "rows": 10000,
+      "sha256": "3ceac60e0391424d4495d19ea40989a1759795a69c9d1bfe7f8a956fd6f0e71b"
+    }
+  },
+  "builder_sha256": "5e7f6b62658db4059d920606d553f2c07378be79f380f13869027ddd2dfe04d7",
+  "classifier_invoked": false,
+  "coverage": {
+    "count_definition": "Label incidence counts; a multi-intent case contributes to every assigned label",
+    "domain_count": 9,
+    "domain_label_counts": {
+      "ACCOUNT": 14,
+      "AFTER_SALES": 44,
+      "CART": 10,
+      "COMPLAINT": 8,
+      "LOGISTICS": 24,
+      "ORDER": 54,
+      "PAYMENT": 20,
+      "POLICY": 20,
+      "PRODUCT": 20
+    },
+    "missing_sub_intents": [],
+    "multi_intent_cases": 0,
+    "sub_intent_count": 17,
+    "sub_intent_label_counts": {
+      "ACCOUNT/MODIFY": 6,
+      "ACCOUNT/QUERY": 8,
+      "AFTER_SALES/APPLY": 22,
+      "AFTER_SALES/CONSULT": 22,
+      "CART/ADD": 3,
+      "CART/QUERY": 4,
+      "CART/REMOVE": 3,
+      "COMPLAINT/APPLY": 5,
+      "COMPLAINT/QUERY": 3,
+      "LOGISTICS/QUERY": 24,
+      "ORDER/CANCEL": 18,
+      "ORDER/MODIFY": 18,
+      "ORDER/QUERY": 18,
+      "PAYMENT/QUERY": 20,
+      "POLICY/CONSULT": 20,
+      "PRODUCT/COMPARE": 6,
+      "PRODUCT/QUERY": 14
+    },
+    "transformation_counts": {
+      "adapted": 16,
+      "verbatim": 198
+    }
+  },
+  "prompt_examples": {
+    "files": [
+      {
+        "byte_count": 5128,
+        "path": "account/examples.jsonl",
+        "sha256": "628c77710c31cb7b76606e8b9c1dd6c44dfc70a0072ae1b0cd68903634e00a3e"
+      },
+      {
+        "byte_count": 8733,
+        "path": "account/general.jsonl",
+        "sha256": "131c9cd08140cd9992b54de81ffee27a353b2a4389793ead6a7c24fdeeb4c6ed"
+      },
+      {
+        "byte_count": 5377,
+        "path": "cart/examples.jsonl",
+        "sha256": "b1e155756a6254cfbfad2801f2c18e9f20ef7a625f538f23078b84e4b808dd14"
+      },
+      {
+        "byte_count": 8912,
+        "path": "cart/general.jsonl",
+        "sha256": "630a8cc0762809abd53c6e17f58d0906a9b3e893099299656e9cf88c3f201148"
+      },
+      {
+        "byte_count": 11982,
+        "path": "complaint/general.jsonl",
+        "sha256": "a6f45ab40684d438350a9551688f80c5ae284b5345ec808a263f3a43fc9635b7"
+      },
+      {
+        "byte_count": 1560,
+        "path": "intent/account_query.jsonl",
+        "sha256": "cb52a53d31a63b3c9b13aa573cf89d11fc44c024ae09ad7f69f7b338dfde03fe"
+      },
+      {
+        "byte_count": 3896,
+        "path": "intent/general.jsonl",
+        "sha256": "a5561179952a7f2fbe85da8cd5b2d1020c5bd2e518bff233a53031838ad06426"
+      },
+      {
+        "byte_count": 1665,
+        "path": "intent/order_query.jsonl",
+        "sha256": "2474e980e5a77486238dda67f0264ce843d65b2004c4355e1f78752aede47d06"
+      },
+      {
+        "byte_count": 1246,
+        "path": "intent/payment_query.jsonl",
+        "sha256": "f93e323072ee4295d345d8b0463551541777aed8c2bef8fc19d053b8050349c4"
+      },
+      {
+        "byte_count": 1570,
+        "path": "intent/policy_consult.jsonl",
+        "sha256": "ca94c2b3185ab8e5db42d68c2e1e8ec951adfb31a337bdcdfb9eec0383aa4766"
+      },
+      {
+        "byte_count": 1882,
+        "path": "intent/product_query.jsonl",
+        "sha256": "7150b2fd08ca6d04b2cd0d1864913f9911aa020623ce4f211c4d9191c6dd8d16"
+      },
+      {
+        "byte_count": 1887,
+        "path": "intent/refund_apply.jsonl",
+        "sha256": "2a509cf0cae5f0b18b6df49adcb52b1aa5efd7c5bb6ab9a5b356eca844d855b5"
+      },
+      {
+        "byte_count": 5435,
+        "path": "logistics/examples.jsonl",
+        "sha256": "17be99e4c403cd8290c55734ffcc01dfa274d97dcb3cd0bd0ab7fbeb0b57a5f5"
+      },
+      {
+        "byte_count": 8305,
+        "path": "logistics/general.jsonl",
+        "sha256": "5c71b0a4a354c92e28e6f1c95825f281fc3304ea6ea0253e9be025151fbb0068"
+      },
+      {
+        "byte_count": 9276,
+        "path": "order/examples.jsonl",
+        "sha256": "ca8dca0f3e95b6cf0f5f91c3fb19527f55bf1ae234d9946458ab995f67675647"
+      },
+      {
+        "byte_count": 9820,
+        "path": "order/general.jsonl",
+        "sha256": "2d8870f0c54e559eddc269965fb17842bfb182f783e0b29afa0c612eefdea6d1"
+      },
+      {
+        "byte_count": 5295,
+        "path": "payment/examples.jsonl",
+        "sha256": "d63a085676764e7089b851cac9ff7ae998a66afe1dba32bfca046a1143f6cee2"
+      },
+      {
+        "byte_count": 8321,
+        "path": "payment/general.jsonl",
+        "sha256": "4528e1c8d28b79255ada4c5c3fa4692a9ca4ec3f5f3ffb81b3a09a849b0ac40c"
+      },
+      {
+        "byte_count": 7826,
+        "path": "policy/examples.jsonl",
+        "sha256": "57759ccd80916c09b2414cb348c0e7f87b5cd9654dbcde0645b71a4c57a9e34d"
+      },
+      {
+        "byte_count": 9688,
+        "path": "policy/general.jsonl",
+        "sha256": "d778af487c3684e2bbe978ae9e148fa3214e9e001c29c3e1a86d94f82e2321dd"
+      },
+      {
+        "byte_count": 6800,
+        "path": "product/examples.jsonl",
+        "sha256": "64db5ae2e1bb8eec06c0e60622707faf1fc382777e7a9e7f6402957c983847f5"
+      },
+      {
+        "byte_count": 10347,
+        "path": "product/general.jsonl",
+        "sha256": "87fad2884b3a6a3c5e070a7cf8eee86fb663a9a08dcf8bc7f8a1dcd8b997b332"
+      },
+      {
+        "byte_count": 6956,
+        "path": "router/examples.jsonl",
+        "sha256": "2fb1a91a96e184d028dc2cd493464126e73fb66f5686fb558ff244f1e7cc84dd"
+      },
+      {
+        "byte_count": 11846,
+        "path": "router/general.jsonl",
+        "sha256": "11bce99a8f8621287d2c5aad82b3a646beeec512a859e948f9710f0ba1c8f279"
+      }
+    ],
+    "records_checked": 955
+  },
+  "sampling": {
+    "anchor_rule": "All reviewed annotation source utterances included before random fill",
+    "deduplication": "Unicode NFKC, casefold, remove all Unicode whitespace",
+    "duplicate_representative": "Earliest source row, except reviewed test anchors take priority",
+    "method": "coverage_enriched_sample",
+    "rng": "Python random.Random.sample with source-order candidates",
+    "sample_size": 10000,
+    "seed": 20261127,
+    "selection_bias": "Coverage-enriched annotated anchors; not an unbiased estimate of natural traffic proportions",
+    "test_query_exclusion": "Random fill excludes normalized test original and adapted queries",
+    "test_size": 214,
+    "unit": "distinct normalized original user utterance"
+  },
+  "schema_version": "ecomcare-jddc-intent-v1",
+  "source": {
+    "assistant_rows": 114664,
+    "byte_count": 20851182,
+    "canonical_source_verified": true,
+    "commit": "cbc12bdadd91277b09f0455b9f5c57e5b8c13462",
+    "distinct_normalized_user_queries": 60233,
+    "embedded_tab_text_rows": 3120,
+    "git_blob_sha1": "41d410b815d92c25cf511783912cfbd6f9a86411",
+    "header_rows": 1,
+    "license_declaration": "No LICENSE file or declared repository license at the pinned commit",
+    "nonempty_user_rows": 98143,
+    "parse_anomalies": [],
+    "path": "data/chat.txt",
+    "physical_rows": 212808,
+    "raw_url": "https://raw.githubusercontent.com/SimonJYang/JDDC-Baseline-Seq2Seq/cbc12bdadd91277b09f0455b9f5c57e5b8c13462/data/chat.txt",
+    "repository": "https://github.com/SimonJYang/JDDC-Baseline-Seq2Seq",
+    "row_parser": "Split physical LF-delimited rows at the first 6 tabs only; preserve all remaining tabs in text; remove terminal CR; skip only the exact first-row header",
+    "session_count": 10945,
+    "sha256": "da864d869818b55642cad0bf6c5ffd1a45333148e922cd1bb16b24a40f3bc68c",
+    "source_line_sha256_definition": "SHA-256 of UTF-8 TSV row without its newline",
+    "total_rows": 212807,
+    "upstream_intent_labels": false,
+    "upstream_readme_unit": "10000 sessions; the project's sample unit is a user utterance",
+    "user_rows": 98143
+  },
+  "split_policy": "All sampled utterances from every test session are test_holdout; all other sampled sessions are development",
+  "taxonomy": {
+    "domains": {
+      "ACCOUNT": [
+        "QUERY",
+        "MODIFY"
+      ],
+      "AFTER_SALES": [
+        "APPLY",
+        "CONSULT"
+      ],
+      "CART": [
+        "QUERY",
+        "ADD",
+        "REMOVE"
+      ],
+      "COMPLAINT": [
+        "APPLY",
+        "QUERY"
+      ],
+      "LOGISTICS": [
+        "QUERY"
+      ],
+      "ORDER": [
+        "QUERY",
+        "MODIFY",
+        "CANCEL"
+      ],
+      "PAYMENT": [
+        "QUERY"
+      ],
+      "POLICY": [
+        "CONSULT"
+      ],
+      "PRODUCT": [
+        "QUERY",
+        "COMPARE"
+      ]
+    },
+    "sha256": "0fcfb029458d23b8f59e8a6a9f4599fe7ab2b608098e18b8ed22e8c7d15bc4cf"
+  }
+}
